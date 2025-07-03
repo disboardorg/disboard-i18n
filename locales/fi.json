@@ -1,0 +1,88 @@
+{
+	"tagline": "DISBOARD: Julkinen palvelinlista",
+	"inviteChanged": "Kutsulinkki on muutettu muotoon {{ inviteChannel }}. :sparkles:",
+	"bumpDone": "Nosto tehty!",
+	"checkOnDisboard": {
+		"embed": "Katso se [DISBOARDista]({{ link }}).",
+		"text": "Katso se DISBOARDista: {{ linkki }}."
+	},
+	"help": {
+		"title": "Hei! Olen DISBOARDin botti ({{ siteLink }})",
+		"commandList": "KOMENTO LISTA",
+		"descriptions": {
+			"bump": "Nostata tämä palvelin.",
+			"page": "Hanki linkki palvelimen DISBOARD-sivulle.",
+			"invite": "Aseta kutsu tälle kanavalle. Jos [kanava] on määritetty, luo kutsu kyseiselle kanavalle.",
+			"help": "Tämä!"
+		},
+		"howTo": "**Miten lisään palvelimeni DISBOARDiin?**\n\n 1. Kirjaudu sisään DISBOARDin verkkosivustolle,\n 2. Siirry Dashboardiin,\n 3. Klikkaa \"Lisää uusi palvelin\"\nTäytä palvelimen tiedot ja tallenna ne. Sinut ohjataan Discordin valtuutussivulle. Jos näin ei ole, napsauta \"Add Bot\" -painiketta palvelimen muokkaussivulla.",
+		"adminOnly": "Admin only.",
+		"supportServer": {
+			"embed": "Tarvitsetko apua? Liity [tukipalvelimeen]({{ invite }})).",
+			"text": "Tarvitsetko apua? Liity tukipalvelimeen:\n<{{ invite }}}>."
+		}
+	},
+	"warning": {
+		"unlisted": "Tämä palvelin ei ole enää listalla, koska kutsu on poistettu.\n*Oletko ylläpitäjä? Luo kutsu uudelleen suorittamalla `{{ command }}`*",
+		"deprecation": {
+			"message": "⚠️ **Säännölliset komennot korvataan slash-komennoilla.**\nAlkaen <t:{{ timestamp }}:F> säännölliset komennot eivät enää toimi ja botti vastaa vain slash-komentoihin.\nKokeile kirjoittaa `/` nähdäksesi luettelon käytettävissä olevista komennoista.",
+			"updateLink": "Jos et näe luetteloa DISBOARDin komennoista, yritä lisätä robotti uudelleen alla olevan linkin kautta:\n {{ updateScopeLink }}."
+		}
+	},
+	"error": {
+		"generic": "Tuntematon virhe tapahtui.\n\nYritä suorittaa komento uudelleen. Jos virhe ei poistu, ilmoita siitä tukipalvelimellamme (<{{ supportServerInvite }}>).\n\nVirheviite: `{{ errorId }}}",
+		"adminOnly": "Vain järjestelmänvalvojat voivat käyttää tätä komentoa.",
+		"invalidChannel": "Väärä kanava: {Yritä esimerkiksi mainita kanava: {{ exampleChannel }}.",
+		"invalidChannelType": "Voin luoda kutsun vain:\n- Tavalliseen tekstikanavaan.\n- Ilmoituskanavaan.\n\n\nMääritä jokin edellä mainituista kanavatyypeistä, johon haluat luoda kutsun.",
+		"invalidMention": "Invalid mention.",
+		"handlingCommand": "Minä hoidan komentosi!",
+		"api": {
+			"down": "DISBOARD API näyttää olevan alhaalla! :sob:\nKokeile myöhemmin uudelleen.",
+			"timeout": "DISBOARD API ei vastannut ajoissa! :sob:\nYritä myöhemmin uudelleen."
+		},
+		"cooldown": {
+			"command": "Olet jäähyllä. Odota {{ numSeconds }} sekuntia ennen kuin suoritat tämän komennon uudelleen.",
+			"user": "Olet jäähyllä. Odota {{ numSeconds }} sekuntia ennen uuden komennon suorittamista."
+		},
+		"permission": {
+			"notice": {
+				"sameChannel": "Minulla ei ole tarpeeksi oikeuksia kutsun luomiseen:",
+				"withTarget": "Minulla ei ole tarpeeksi oikeuksia mainitulla kanavalla kutsun luomiseen:"
+			},
+			"instructions": {
+				"sameChannel": "Pyydän, että myönnät minulle edellä mainitut käyttöoikeudet tällä kanavalla.",
+				"withTarget": "Pyydän, että myönnät minulle edellä mainitut käyttöoikeudet {{ channel }} kanavalle."
+			},
+			"details": "{{ viewChannelEmoji }} Näytä kanava\n{{ createInviteEmoji }} Create Invite\n{{ manageChannelEmoji }} Hallitse kanavaa",
+			"followUp": "Kun olet tehnyt niin, suorita komento:`{{ command }}`."
+		},
+		"server": {
+			"private": {
+				"embed": "Tämä palvelin on asetettu **yksityiseksi**, joten sitä ei voi nostattaa.\n*Oletko ylläpitäjä? Aseta palvelin julkiseksi [ohjauspaneelista] ({{ dashboardLink }}), jotta voit nostattaa tämän palvelimen.*",
+				"text": "Tämä palvelin on asetettu **yksityiseksi**, joten sitä ei voi nostattaa.\n*Oletko ylläpitäjä? Aseta se julkiseksi ohjauspaneelista (<{{ dashboardLink }}>), jotta voit nostattaa tämän palvelimen.*"
+			},
+			"notFound": {
+				"embed": "Tätä palvelinta ei ole vielä lisätty DISBOARDiin.\n*Oletko ylläpitäjä? Lisää tämä palvelin [ohjauspaneelissa]({{ dashboardLink }}) kautta.*",
+				"text": "Tätä palvelinta ei ole vielä lisätty DISBOARDiin.\n*Oletko ylläpitäjä? Lisää tämä palvelin ohjauspaneelissa <{{ dashboardLink }}> kautta.*"
+			},
+			"invalidInvite": {
+				"admin": "Palvelimellasi ei ole voimassa olevaa linkkiä. Suorita {{ command }} kutsun asettamiseksi ja suorita komento sitten uudelleen.",
+				"member": "Palvelimellasi ei ole voimassa olevaa linkkiä. Pyydä ylläpitäjää suorittamaan  {{ command }} kutsun asettamiseksi ja suorita komento sitten uudelleen."
+			}
+
+		}
+	},
+	"debug": {
+		"server": "`Palvelimen ID`: {{ serverId }}",
+		"shard": "`Osion ID`: {{ shardId }}",
+		"cluster": "`Klusterin ID`: {{ clusterId }}",
+		"invite": "`Kutsulinkki`: {{ invite }}",
+		"main": "`Pääkieli`: `{{ langCode }}`",
+		"default": "`Oletuskanava`: {{ defaultChannel }}",
+		"latency": "`Osion viive`: {{ shardLatency }}ms"
+	},
+	"moderator": {
+		"is": "{{ user }} on DISBOARDin moderaattori.",
+		"not": "{{ user }} ei ole DISBOARDin moderaattori."
+	}
+}
